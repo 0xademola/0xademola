@@ -1,3 +1,5 @@
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=0xademola&theme=0)](https://git-wrapped.com/profiles/0xademola)
+
 <h1 align="center">Hi, I'm Ademola 👋</h1>
 <h3 align="center">Computer science graduate from Lagos, building developer security tooling at Friehub</h3>
 
@@ -32,8 +34,6 @@ Open-source catalog of reusable backend module specifications that generates mat
 
 Both projects welcome contributions. Frensense takes corpus examples, fixtures and bug reports; see its
 [contributing guide](https://github.com/Friehub/Frensense-v2/blob/main/CONTRIBUTING.md).
-
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=0xademola&theme=0)](https://git-wrapped.com/profiles/0xademola)
 
 ---
 
